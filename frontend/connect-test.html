@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Lost and Found</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            margin: 0;
+            padding: 25px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        h1 {
+            color: #2563eb;
+            text-align: center;
+        }
+
+        input, select, textarea, button {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .item {
+            background: #f1f5f9;
+            padding: 15px;
+            margin: 12px 0;
+            border-radius: 8px;
+        }
+
+        #message {
+            text-align: center;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Campus Lost and Found Portal</h1>
+
+    <h2>Report Lost / Found Item</h2>
+
+    <form id="itemForm">
+
+        <input type="text" id="title"
+            placeholder="Item Name" required>
+
+        <textarea id="description"
+            placeholder="Description" required></textarea>
+
+        <input type="text" id="category"
+            placeholder="Category" required>
+
+        <select id="type" required>
+            <option value="">Select Type</option>
+            <option value="Lost">Lost Item</option>
+            <option value="Found">Found Item</option>
+        </select>
+
+        <input type="text" id="location"
+            placeholder="Location" required>
+
+        <input type="date" id="date" required>
+
+        <input type="text" id="contactName"
+            placeholder="Your Name" required>
+
+        <input type="email" id="contactEmail"
+            placeholder="Your Email" required>
+
+        <button type="submit">Submit Item</button>
+
+    </form>
+
+    <p id="message"></p>
+
+    <hr>
+
+    <h2>All Lost and Found Items</h2>
+
+    <div id="itemsList">
+        Loading items...
+    </div>
+
+</div>
+
+<script src="connect.js"></script>
+
+</body>
+</html>
